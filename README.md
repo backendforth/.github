@@ -55,7 +55,7 @@ name: PR monthly Slack digest
 
 on:
   schedule:
-    - cron: "0 11 1 * *"  # 1st of month, 11:00 UTC (~12:00 Europe/Berlin)
+    - cron: "0 11 2 * *"  # 2nd of month, 11:00 UTC (~12:00 Europe/Berlin) — day after Dependabot opens its bundles on the 1st
   workflow_dispatch:
 
 jobs:
